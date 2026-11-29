@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T19:20:39.726196+00:00",
+  "generated": "2026-11-29T00:56:51.667649+00:00",
   "packages": [
     {
       "package": "db2-sqlglot-dialect",
@@ -15,10 +15,6 @@
         "last_month": 1248,
         "last_day": 12,
         "series": [
-          {
-            "date": "2026-08-29",
-            "downloads": 31
-          },
           {
             "date": "2026-08-30",
             "downloads": 25
@@ -397,10 +393,6 @@
         "last_day": 6,
         "series": [
           {
-            "date": "2026-08-29",
-            "downloads": 4
-          },
-          {
             "date": "2026-08-31",
             "downloads": 6
           },
@@ -721,10 +713,6 @@
         "last_month": 15278,
         "last_day": 453,
         "series": [
-          {
-            "date": "2026-08-29",
-            "downloads": 368
-          },
           {
             "date": "2026-08-30",
             "downloads": 460
@@ -1099,10 +1087,6 @@
         "last_day": 52,
         "series": [
           {
-            "date": "2026-08-29",
-            "downloads": 28
-          },
-          {
             "date": "2026-08-30",
             "downloads": 13
           },
@@ -1476,10 +1460,6 @@
         "last_day": 33,
         "series": [
           {
-            "date": "2026-08-29",
-            "downloads": 7
-          },
-          {
             "date": "2026-08-30",
             "downloads": 2
           },
@@ -1852,10 +1832,6 @@
         "last_month": 487,
         "last_day": 15,
         "series": [
-          {
-            "date": "2026-08-29",
-            "downloads": 8
-          },
           {
             "date": "2026-08-30",
             "downloads": 5
