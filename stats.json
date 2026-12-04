@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T08:30:12.512358+00:00",
+  "generated": "2026-12-04T06:55:33.205657+00:00",
   "packages": [
     {
       "package": "db2-sqlglot-dialect",
@@ -11,14 +11,10 @@
         "series": []
       },
       "pepy": {
-        "all_time": 9486,
-        "last_month": 1290,
-        "last_day": 48,
+        "all_time": 9562,
+        "last_month": 1294,
+        "last_day": 40,
         "series": [
-          {
-            "date": "2026-09-04",
-            "downloads": 80
-          },
           {
             "date": "2026-09-05",
             "downloads": 226
@@ -370,6 +366,14 @@
           {
             "date": "2026-12-01",
             "downloads": 48
+          },
+          {
+            "date": "2026-12-02",
+            "downloads": 36
+          },
+          {
+            "date": "2026-12-03",
+            "downloads": 40
           }
         ]
       }
@@ -384,9 +388,9 @@
         "series": []
       },
       "pepy": {
-        "all_time": 1695,
-        "last_month": 634,
-        "last_day": 1,
+        "all_time": 1817,
+        "last_month": 751,
+        "last_day": 86,
         "series": [
           {
             "date": "2026-09-05",
@@ -699,6 +703,14 @@
           {
             "date": "2026-12-01",
             "downloads": 1
+          },
+          {
+            "date": "2026-12-02",
+            "downloads": 36
+          },
+          {
+            "date": "2026-12-03",
+            "downloads": 86
           }
         ]
       }
@@ -713,14 +725,10 @@
         "series": []
       },
       "pepy": {
-        "all_time": 179152,
-        "last_month": 15925,
-        "last_day": 1033,
+        "all_time": 181410,
+        "last_month": 17138,
+        "last_day": 1198,
         "series": [
-          {
-            "date": "2026-09-04",
-            "downloads": 298
-          },
           {
             "date": "2026-09-05",
             "downloads": 226
@@ -1068,6 +1076,14 @@
           {
             "date": "2026-12-01",
             "downloads": 1033
+          },
+          {
+            "date": "2026-12-02",
+            "downloads": 1060
+          },
+          {
+            "date": "2026-12-03",
+            "downloads": 1198
           }
         ]
       }
@@ -1082,14 +1098,10 @@
         "series": []
       },
       "pepy": {
-        "all_time": 40637,
-        "last_month": 1637,
-        "last_day": 75,
+        "all_time": 40737,
+        "last_month": 1620,
+        "last_day": 52,
         "series": [
-          {
-            "date": "2026-09-04",
-            "downloads": 51
-          },
           {
             "date": "2026-09-05",
             "downloads": 30
@@ -1437,6 +1449,14 @@
           {
             "date": "2026-12-01",
             "downloads": 75
+          },
+          {
+            "date": "2026-12-02",
+            "downloads": 48
+          },
+          {
+            "date": "2026-12-03",
+            "downloads": 52
           }
         ]
       }
@@ -1451,14 +1471,10 @@
         "series": []
       },
       "pepy": {
-        "all_time": 4867,
-        "last_month": 1103,
-        "last_day": 14,
+        "all_time": 4922,
+        "last_month": 1131,
+        "last_day": 29,
         "series": [
-          {
-            "date": "2026-09-04",
-            "downloads": 23
-          },
           {
             "date": "2026-09-05",
             "downloads": 21
@@ -1806,6 +1822,14 @@
           {
             "date": "2026-12-01",
             "downloads": 14
+          },
+          {
+            "date": "2026-12-02",
+            "downloads": 26
+          },
+          {
+            "date": "2026-12-03",
+            "downloads": 29
           }
         ]
       }
@@ -1820,9 +1844,9 @@
         "series": []
       },
       "pepy": {
-        "all_time": 3982,
-        "last_month": 500,
-        "last_day": 1,
+        "all_time": 4020,
+        "last_month": 531,
+        "last_day": 14,
         "series": [
           {
             "date": "2026-09-05",
@@ -2119,6 +2143,14 @@
           {
             "date": "2026-11-30",
             "downloads": 1
+          },
+          {
+            "date": "2026-12-02",
+            "downloads": 24
+          },
+          {
+            "date": "2026-12-03",
+            "downloads": 14
           }
         ]
       }
