@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T11:37:42.397463+00:00",
+  "generated": "2026-12-13T03:34:32.882685+00:00",
   "packages": [
     {
       "package": "db2-sqlglot-dialect",
@@ -15,10 +15,6 @@
         "last_month": 1134,
         "last_day": 89,
         "series": [
-          {
-            "date": "2026-09-13",
-            "downloads": 3
-          },
           {
             "date": "2026-09-14",
             "downloads": 32
@@ -388,14 +384,10 @@
         "series": []
       },
       "pepy": {
-        "all_time": 2241,
+        "all_time": 2255,
         "last_month": 1054,
         "last_day": 16,
         "series": [
-          {
-            "date": "2026-09-13",
-            "downloads": 3
-          },
           {
             "date": "2026-09-14",
             "downloads": 3
@@ -487,6 +479,10 @@
           {
             "date": "2026-10-10",
             "downloads": 12
+          },
+          {
+            "date": "2026-10-11",
+            "downloads": 14
           },
           {
             "date": "2026-10-12",
@@ -725,14 +721,10 @@
         "series": []
       },
       "pepy": {
-        "all_time": 186452,
+        "all_time": 186662,
         "last_month": 17506,
         "last_day": 1199,
         "series": [
-          {
-            "date": "2026-09-13",
-            "downloads": 266
-          },
           {
             "date": "2026-09-14",
             "downloads": 339
@@ -840,6 +832,10 @@
           {
             "date": "2026-10-10",
             "downloads": 270
+          },
+          {
+            "date": "2026-10-11",
+            "downloads": 210
           },
           {
             "date": "2026-10-12",
@@ -1098,14 +1094,10 @@
         "series": []
       },
       "pepy": {
-        "all_time": 41291,
+        "all_time": 41321,
         "last_month": 1624,
         "last_day": 170,
         "series": [
-          {
-            "date": "2026-09-13",
-            "downloads": 14
-          },
           {
             "date": "2026-09-14",
             "downloads": 75
@@ -1213,6 +1205,10 @@
           {
             "date": "2026-10-10",
             "downloads": 55
+          },
+          {
+            "date": "2026-10-11",
+            "downloads": 34
           },
           {
             "date": "2026-10-12",
@@ -1471,14 +1467,10 @@
         "series": []
       },
       "pepy": {
-        "all_time": 5134,
+        "all_time": 5166,
         "last_month": 1167,
         "last_day": 116,
         "series": [
-          {
-            "date": "2026-09-13",
-            "downloads": 16
-          },
           {
             "date": "2026-09-14",
             "downloads": 6
@@ -1586,6 +1578,10 @@
           {
             "date": "2026-10-10",
             "downloads": 28
+          },
+          {
+            "date": "2026-10-11",
+            "downloads": 32
           },
           {
             "date": "2026-10-12",
