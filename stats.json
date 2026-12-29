@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T03:19:27.304693+00:00",
+  "generated": "2026-12-29T11:51:10.002472+00:00",
   "packages": [
     {
       "package": "db2-sqlglot-dialect",
@@ -11,9 +11,9 @@
         "series": []
       },
       "pepy": {
-        "all_time": 10515,
-        "last_month": 1181,
-        "last_day": 5,
+        "all_time": 10525,
+        "last_month": 1164,
+        "last_day": 10,
         "series": [
           {
             "date": "2026-09-30",
@@ -370,6 +370,10 @@
           {
             "date": "2026-12-27",
             "downloads": 5
+          },
+          {
+            "date": "2026-12-28",
+            "downloads": 10
           }
         ]
       }
@@ -384,9 +388,9 @@
         "series": []
       },
       "pepy": {
-        "all_time": 2394,
-        "last_month": 1098,
-        "last_day": 6,
+        "all_time": 2396,
+        "last_month": 1094,
+        "last_day": 2,
         "series": [
           {
             "date": "2026-09-30",
@@ -719,6 +723,10 @@
           {
             "date": "2026-12-27",
             "downloads": 6
+          },
+          {
+            "date": "2026-12-28",
+            "downloads": 2
           }
         ]
       }
@@ -733,9 +741,9 @@
         "series": []
       },
       "pepy": {
-        "all_time": 196818,
-        "last_month": 19863,
-        "last_day": 338,
+        "all_time": 197287,
+        "last_month": 19965,
+        "last_day": 469,
         "series": [
           {
             "date": "2026-09-30",
@@ -1092,6 +1100,10 @@
           {
             "date": "2026-12-27",
             "downloads": 338
+          },
+          {
+            "date": "2026-12-28",
+            "downloads": 469
           }
         ]
       }
@@ -1106,9 +1118,9 @@
         "series": []
       },
       "pepy": {
-        "all_time": 44128,
-        "last_month": 3639,
-        "last_day": 209,
+        "all_time": 44375,
+        "last_month": 3870,
+        "last_day": 247,
         "series": [
           {
             "date": "2026-09-30",
@@ -1465,6 +1477,10 @@
           {
             "date": "2026-12-27",
             "downloads": 209
+          },
+          {
+            "date": "2026-12-28",
+            "downloads": 247
           }
         ]
       }
@@ -1479,9 +1495,9 @@
         "series": []
       },
       "pepy": {
-        "all_time": 6053,
-        "last_month": 1263,
-        "last_day": 38,
+        "all_time": 6058,
+        "last_month": 1233,
+        "last_day": 5,
         "series": [
           {
             "date": "2026-09-30",
@@ -1838,6 +1854,10 @@
           {
             "date": "2026-12-27",
             "downloads": 38
+          },
+          {
+            "date": "2026-12-28",
+            "downloads": 5
           }
         ]
       }
@@ -1852,9 +1872,9 @@
         "series": []
       },
       "pepy": {
-        "all_time": 4258,
-        "last_month": 316,
-        "last_day": 10,
+        "all_time": 4266,
+        "last_month": 309,
+        "last_day": 8,
         "series": [
           {
             "date": "2026-10-01",
@@ -2187,6 +2207,10 @@
           {
             "date": "2026-12-27",
             "downloads": 10
+          },
+          {
+            "date": "2026-12-28",
+            "downloads": 8
           }
         ]
       }
